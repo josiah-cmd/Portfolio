@@ -90,7 +90,7 @@ portfolio/
 
 ## 👤 Author
 
-* **Student Name:** *(Your Name Here)*
+* **Student Name: Josiah C. Carrera
 * **Course:** IT Elective 4
 * **Institution:** Universidad de Dagupan
 
